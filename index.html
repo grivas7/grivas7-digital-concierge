@@ -1,160 +1,833 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Grivas 7 Digital Concierge</title>
 
-<style>
-
-body{
-
-margin:0;
-
-font-family:Arial,sans-serif;
-
-background:#f5f7fa;
-
-color:#333;
-
-}
-
-header{
-
-background:#0d6efd;
-
-color:white;
-
-padding:50px;
-
-text-align:center;
-
-}
-
-header h1{
-
-margin:0;
-
-font-size:40px;
-
-}
-
-header p{
-
-font-size:20px;
-
-}
-
-.container{
-
-max-width:1000px;
-
-margin:auto;
-
-padding:30px;
-
-}
-
-.card{
-
-background:white;
-
-padding:20px;
-
-margin-bottom:20px;
-
-border-radius:15px;
-
-box-shadow:0 4px 12px rgba(0,0,0,.1);
-
-transition:.3s;
-
-}
-
-.card:hover{
-
-transform:translateY(-5px);
-
-}
-
-a{
-
-text-decoration:none;
-
-color:#0d6efd;
-
-font-weight:bold;
-
-font-size:18px;
-
-}
-
-footer{
-
-text-align:center;
-
-padding:30px;
-
-color:#888;
-
-}
-
-</style>
+<link rel="stylesheet" href="css/style.css">
 
 </head>
 
 <body>
+    <nav class="navbar">
 
-<header>
+<div class="logo">
 
-<h1>🏖 Grivas 7</h1>
+🏡 Grivas 7
 
-<p>Digital Concierge</p>
+</div>
+
+<ul>
+
+<li><a href="#favorites">Favorites</a></li>
+
+<li><a href="#beaches">Beaches</a></li>
+
+<li><a href="#restaurants">Restaurants</a></li>
+
+<li><a href="#activities">Activities</a></li>
+
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+<header class="hero">
+
+<h1>Welcome to Grivas 7</h1>
+
+<p class="subtitle">
+Discover Vonitsa Like a Local
+</p>
+
+<a class="button" href="#beaches">Explore</a>
 
 </header>
 
-<div class="container">
+<section class="welcome-info">
+
+    <div class="welcome-image">
+        >
+    </div>
+
+    <div class="welcome-text">
+
+        <h2>🇬🇷 Welcome to Grivas 7</h2>
+
+        <p class="intro">
+            Welcome to Vonitsa! We hope you enjoy your stay,
+            discover our beautiful town and feel at home at Grivas 7.
+        </p>
+
+        <div class="wifi-box">
+
+            <div class="wifi-info">
+                <h3>📶 Guest Wi-Fi</h3>
+
+                <p>
+                    Free Wi-Fi is available during your stay.
+                    Simply scan the QR code with your phone's camera
+                    to connect.
+                </p>
+
+                <p class="wifi-name">
+                    Network: <strong>Amvrakiko breeze_Guest</strong>
+                </p>
+            </div>
+
+            <img src="images/wifi-guest.png"
+                 alt="QR code for Grivas 7 guest Wi-Fi"
+                 class="wifi-qr">
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="favorites" class="favorites">
+
+<h2>⭐ Our Favorite Places</h2>
+
+<p class="intro">
+These are the places we personally recommend to all our guests.
+</p>
+
+<div class="cards">
 
 <div class="card">
 
-<h2>🏖 Beaches</h2>
+    <img
+    src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800"
+    alt="Maistrali Beach">
 
-<p>Discover the best beaches around Vonitsa.</p>
+    <div class="card-content">
+
+        <h3>🏖 Maistrali Beach</h3>
+
+        <p class="distance">🚶 14 minutes walk</p>
+
+        <p>
+        Our favourite beach in Vonitsa.
+        Free sunbeds, crystal-clear water and excellent restaurants.
+        </p>
+
+        <a href="https://maps.google.com/?q=Maistrali+Beach+Vonitsa"target="_blank" class="button"> 📍 Open in Google Maps </a>
+
+    </div>
+
+<div class="card">
+
+<img
+src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?w=800"
+alt="Kokumitsa">
+
+<div class="card-content">
+
+<h3>🏝 Kokumitsa Island</h3>
+
+<p class="distance">🚶 15 minutes walk</p>
+
+<p>
+
+A beautiful little island connected by a bridge.
+Perfect for walking, running and enjoying the sunset.
+
+</p>
+
+<a href="https://maps.google.com/?q=Kokumitsa+Island+Vonitsa+Greece"
+   target="_blank"
+   class="button">
+📍 Open in Google Maps
+</a>
 
 </div>
 
 <div class="card">
 
-<h2>🍽 Restaurants</h2>
+<img
+src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=800"
+alt="Fresh Bar">
 
-<p>Taste the local Greek cuisine.</p>
+<div class="card-content">
+
+<h3>☕ Fresh Bar</h3>
+
+<p class="distance">🚶 14 minutes walk</p>
+
+<p>
+
+Our favourite place for breakfast,
+excellent coffee and fresh juices before the beach.
+
+</p>
+
+<a href="https://maps.google.com/?q=Fresh+Bar+Vonitsa+Greece"
+   target="_blank"
+   class="button">
+📍 Open in Google Maps
+</a>
+
+</div>
+
+</div>
+
+
+<section id="beaches" class="favorites">
+
+<h2>🏖 Best Beaches</h2>
+
+<p class="intro">
+Our favourite beaches around Vonitsa and Lefkada.
+</p>
+
+<div class="cards">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800">
+
+<div class="card-content">
+
+<h3>Maistrali Beach</h3>
+
+<p class="distance">🚶 14 min walk</p>
+
+<p>
+
+Free sunbeds.
+Excellent restaurants.
+Crystal-clear water.
+
+</p>
+
+<a href="https://maps.google.com/?q=Maistrali+Beach+Vonitsa+Greece"
+   target="_blank"
+   class="button">
+    📍 Open in Google Maps
+</a>
+
+</div>
 
 </div>
 
 <div class="card">
 
-<h2>🏰 Attractions</h2>
+<img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?w=800">
 
-<p>Castle, Kokumitsa Island and more.</p>
+<div class="card-content">
+
+<h3>Panagia Beach</h3>
+
+<p class="distance">🚗 14 min drive</p>
+
+<p>
+
+Quiet beach.
+Free sunbeds.
+Great food.
+
+</p>
+
+<a href="https://www.google.com/maps/dir/Grivas+7,+Vonitsa+30002,+Greece/Beach+Panagia,+Panagia,+Vonitsa+30002,+Greece"
+   target="_blank"
+   class="button">
+    🧭 Start Navigation
+</a>
+
+</div>
 
 </div>
 
 <div class="card">
+
+<img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?w=800">
+
+<div class="card-content">
+
+<h3>Kathisma Beach</h3>
+
+<p class="distance">🚗 1h 08 min</p>
+
+<p>
+
+One of the most famous beaches in Greece.
+
+</p>
+
+<a href="https://www.google.com/maps/dir/Grivas+7,+Vonitsa+30002,+Greece/Kathisma+Beach,+310+80,+Greece"
+   target="_blank"
+   class="button">
+    🧭 Start Navigation
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="restaurants" class="favorites">
+
+<h2>🍽 Restaurants & Cafés</h2>
+
+<p class="intro">
+Our favourite places to eat, drink and enjoy Greek hospitality.
+</p>
+
+<div class="cards">
+
+<div class="card">
+
+<img src="images/barcode.png" alt="Paralia - Vonitsa">
+
+<div class="card">
+
+    
+
+    <div class="card-content">
+
+        <h3>🍽 Paralia – Seafront Promenade</h3>
+
+        <p class="distance">🚶 14 min walk</p>
+
+        <p>
+
+            The seafront promenade of Vonitsa is one of our favourite places.
+
+            Here you will find many restaurants, traditional tavernas, cafés
+            and bars with beautiful sea views.
+
+            Wherever you choose to sit, you can enjoy fresh seafood,
+            traditional Greek cuisine and a relaxed atmosphere.
+
+        </p>
+
+        <a href="https://www.google.com/maps/dir/Grivas+7,+Vonitsa+30002,+Greece/Emmanouil+Deligiorgi,+Vonitsa+300+02,+Greece"
+           target="_blank"
+           class="button">
+
+            🧭 Walk to the Promenade
+
+        </a>
+
+    </div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=800">
+
+<div class="card-content">
+
+<h3>☕ Fresh Bar</h3>
+
+<p class="distance">🚶 14 min walk</p>
+
+<p>
+
+Excellent coffee, breakfast, fresh orange juice and snacks before going to the beach.
+
+</p>
+
+<a href="https://www.google.com/maps/dir/Grivas+7,+Vonitsa+30002,+Greece/Fresh+Bar,+Vonitsa,+Greece"
+   target="_blank"
+   class="button">
+   🧭 Navigate from Grivas 7
+</a>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800">
+
+<div class="card-content">
+
+<h3>☕ Barcode</h3>
+
+<p class="distance">🚶 15 min walk</p>
+
+<p>
+
+Our favourite coffee place in the centre of Vonitsa.
+
+Perfect for your morning coffee.
+
+</p>
+
+<a href="https://www.google.com/maps/dir/Grivas+7,+Vonitsa+30002,+Greece/Barcode,+Vonitsa,+Greece"
+   target="_blank"
+   class="button">
+   🧭 Navigate from Grivas 7
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="activities" class="favorites">
+
+<h2>🏃 Activities & Attractions</h2>
+
+<p class="intro">
+
+Enjoy nature, history and beautiful sunsets.
+
+</p>
+
+<div class="cards">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?w=800">
+
+<div class="card-content">
+
+<h3>🏝 Kokumitsa Island</h3>
+
+<p class="distance">🚶 15 min walk</p>
+
+<p>
+
+Walk around the island, enjoy the sunset and use the free outdoor fitness equipment.
+
+</p>
+
+<a href="https://www.google.com/maps/dir/Grivas+7,+Vonitsa+30002,+Greece/Kokumitsa+Island,+Vonitsa,+Greece"
+   target="_blank"
+   class="button">
+   🧭 Walk from Grivas 7
+</a>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=800">
+
+<div class="card-content">
+
+<h3>🏰 Castle of Vonitsa</h3>
+
+<p class="distance">🚶 18 min walk</p>
+
+<p>
+
+The Castle of Vonitsa is one of the largest and best-preserved Venetian castles in western Greece.
+
+Walk through its historic walls, admire the breathtaking panoramic views over the Ambracian Gulf and discover centuries of history.
+
+A perfect place for unforgettable photos, especially at sunset.
+
+</p>
+
+<a href="https://www.google.com/maps/dir/Grivas+7,+Vonitsa+30002,+Greece/Castle+of+Vonitsa,+Vonitsa,+Greece"
+   target="_blank"
+   class="button">
+
+🧭 Walk from Grivas 7
+
+</a>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1483721310020-03333e577078?w=800">
+
+<div class="card-content">
+
+<h3>🏃 Walking & Running at Kokumitsa</h3>
+
+<p class="distance">🚶 15 min walk</p>
+
+<p>
+
+Start your morning with a walk or a run around beautiful Kokumitsa Island.
+
+Enjoy the sea breeze, breathtaking views and the peaceful atmosphere.
+
+You will also find free outdoor fitness equipment, perfect for a quick workout while enjoying nature.
+
+</p>
+
+<a href="https://www.google.com/maps/dir/Grivas+7,+Vonitsa+30002,+Greece/Kokumitsa+Island,+Vonitsa,+Greece"
+target="_blank"
+class="button">
+
+🧭 Walk from Grivas 7
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="daytrips" class="favorites">
+
+<h2>🚗 Day Trips</h2>
+
+<p class="intro">
+
+The most beautiful beaches near Vonitsa.
+
+Perfect for a one-day trip.
+
+</p>
+
+<div class="cards">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800">
+
+<div class="card-content">
+
+<h3>🏖 Kathisma Beach</h3>
+
+<p class="distance">🚗 1 h 08 min</p>
+
+<p>
+
+One of the most beautiful beaches in Greece.
+
+Turquoise water and white cliffs.
+
+</p>
+
+<<a href="https://www.google.com/maps/dir/Grivas+7,+Vonitsa+30002,+Greece/Kathisma+Beach,+Lefkada,+Greece"
+   target="_blank"
+   class="button">
+   🧭 Navigate from Grivas 7
+</a>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?w=800">
+
+<div class="card-content">
+
+<h3>🏖 Porto Katsiki</h3>
+
+<p class="distance">🚗 1 h 30 min</p>
+
+<p>
+
+Probably the most famous beach on Lefkada.
+
+</p>
+
+<a href="https://www.google.com/maps/dir/Grivas+7,+Vonitsa+30002,+Greece/Porto+Katsiki,+Lefkada,+Greece"
+   target="_blank"
+   class="button">
+   🧭 Navigate from Grivas 7
+</a>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?w=800">
+
+<div class="card-content">
+
+<h3>🏖 Egremni Beach</h3>
+
+<p class="distance">🚗 1 h 40 min</p>
+
+<p>
+
+Crystal-clear water and spectacular scenery.
+
+</p>
+
+<a href="https://www.google.com/maps/dir/Grivas+7,+Vonitsa+30002,+Greece/Egremni+Beach,+Lefkada,+Greece"
+   target="_blank"
+   class="button">
+   🧭 Navigate from Grivas 7
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="airports" class="favorites">
 
 <h2>✈ Airports</h2>
 
-<p>Useful directions for your arrival.</p>
+<p class="intro">
+
+The nearest airports.
+
+</p>
+
+<div class="cards">
+
+<div class="card">
+
+<div class="card-content">
+
+<h3>✈ Preveza Airport (PVK)</h3>
+
+<p class="distance">🚗 15 minutes</p>
+
+<p>
+
+The closest airport to the apartment.
+
+</p>
+
+<a href="https://www.google.com/maps/dir/Grivas+7,+Vonitsa+30002,+Greece/Preveza+Airport+(PVK)"
+   target="_blank"
+   class="button">
+   ✈ Navigate to Preveza Airport
+</a>
 
 </div>
 
 </div>
 
-<footer>
+<div class="card">
 
-Grivas 7 • Vonitsa • Greece
+<div class="card-content">
 
-</footer>
+<h3>✈ Athens Airport (ATH)</h3>
+
+<p class="distance">🚗 3 hours</p>
+
+<p>
+
+International airport with flights from all over Europe.
+
+</p>
+
+<a href="https://www.google.com/maps/dir/Grivas+7,+Vonitsa+30002,+Greece/Athens+International+Airport"
+   target="_blank"
+   class="button">
+   ✈ Navigate to Athens Airport
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" class="contact">
+
+    <h2>📞 Need Help?</h2>
+
+    <p>
+        We are always happy to help you during your stay.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <div class="card-content">
+
+                <h3>👩 Violeta</h3>
+
+                <p><strong>Languages</strong></p>
+
+                <p>🇬🇷 Greek<br>
+                🇬🇧 English<br>
+                🇷🇴 Romanian</p>
+
+                <a href="https://wa.me/306982020221" target="_blank">
+                    💬 WhatsApp
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+    <div class="card-content">
+
+        <h3>👩 Georgiana</h3>
+
+        <p><strong>Languages</strong></p>
+
+        <p>
+        🇬🇷 Greek<br>
+        🇬🇧 English<br>
+        🇷🇴 Romanian<br>
+        🇩🇪 German<br>
+        🇮🇹 Italian
+        </p>
+
+        <p><strong>WhatsApp</strong></p>
+
+        <p>@the.georgiana.c</p>
+
+        <a href="https://wa.me/41765898766"
+   target="_blank"
+   class="button">
+💬 Contact on WhatsApp
+        </a>
+
+    </div>
+
+</div>
+
+        <div class="card">
+
+    <div class="card-content">
+
+        <h3>👩 Mariana</h3>
+
+        <p><strong>Languages</strong></p>
+
+        <p>
+        🇷🇴 Romanian<br>
+        🇬🇧 English<br>
+        🇩🇪 German<br>
+        🇮🇹 Italian
+        </p>
+
+        <p><strong>WhatsApp</strong></p>
+
+        <p>@the.MariVill</p>
+
+        <a href="https://wa.me/41765816928"
+   target="_blank"
+   class="button">
+💬 Contact on WhatsApp
+</a>
+
+         </div>
+
+       </div>
+
+    </div>
+
+    <br><br>
+
+    <h2>🚨 Emergency Numbers</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="card-content">
+                <h3>🚑 Ambulance</h3>
+                <p><strong>166</strong></p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-content">
+                <h3>👮 Police</h3>
+                <p><strong>100</strong></p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-content">
+                <h3>🚒 Fire Brigade</h3>
+                <p><strong>199</strong></p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-content">
+                <h3>☎ European Emergency</h3>
+                <p><strong>112</strong></p>
+            </div>
+        </div>
+
+         <div class="card">
+        <div class="card-content">
+            <h3>🚤 Coast Guard</h3>
+            <p><strong>108</strong></p>
+            <p>For emergencies at sea.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-content">
+            <h3>🧳 Tourist Police</h3>
+            <p><strong>1571</strong></p>
+            <p>Tourist assistance and information.</p>
+        </div>
+    </div>
+
+</div>
+
+    </div>
+
+    <section class="contact">
+
+<h2>🏡 Apartment Address</h2>
+
+<p>
+
+Grivas 7<br>
+
+Vonitsa 30002<br>
+
+Greece
+
+</p>
+
+<a href="https://maps.google.com/?q=Grivas+7+Vonitsa+30002+Greece"
+target="_blank">
+
+📍 Open in Google Maps
+
+</a>
+
+</section>
+
+⭐⭐⭐⭐⭐
+
+Thank you for choosing Grivas 7
+
+We wish you a wonderful holiday in Greece.
+
+Enjoy your stay!
+
+❤️
+
+</section>
+
+<script src="js/script.js"></script>
 
 </body>
 

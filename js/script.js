@@ -1,1 +1,1 @@
-console.log("Grivas 7 Digital Concierge");
+console.log("Welcome to Grivas 7");
